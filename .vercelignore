@@ -1,0 +1,7 @@
+private
+private/*
+node_modules
+.git
+*.log
+.env
+.env.*
